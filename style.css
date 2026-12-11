@@ -1,0 +1,44 @@
+.hero {
+    width: 600px;
+    height: 300px;
+    background-color: #7f9f6d;
+    border-width: 10px;
+    border-color: rgb(229, 255, 0);
+    border-style:solid;
+    border-radius: 40px;
+    padding: 30px;
+    margin: 60px;
+    box-sizing: border-box;
+
+    font-size: 50px;
+    font-family: sans-serif;
+    color: #fff;
+}
+.box {
+    width: 200px;
+    height: 200px;
+    background-color: #b7b295;
+}
+
+h1 {
+    border-left: 4px solid #0650cf;
+    padding-left: 40px;
+    padding-bottom: 20px;
+    font-family: sans-serif;
+    color: #6b6b6b;
+}
+
+.botton {
+    display: inline-block;
+    width: 200px;
+    height: 80px;
+    background-color: #ffea2b;
+    padding-top: 10px;
+    box-sizing: border-box;
+
+    font-size: 50px;
+    font-family: sans-serif;
+    color: #7f9f6d;
+    text-decoration: none;
+    text-align: center;
+}
